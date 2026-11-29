@@ -1,69 +1,63 @@
 {
-  "dayKey": "2026-11-28",
-  "generatedAt": "2026-11-28T11:43:37.997Z",
+  "dayKey": "2026-11-29",
+  "generatedAt": "2026-11-29T11:55:31.008Z",
   "source": "Open-Meteo daily shared snapshot",
   "regions": {
     "TR-istanbul": {
       "locationName": "Istanbul",
-      "temperatureC": 17,
-      "humidity": 70,
-      "windKmh": 6,
-      "precipitationChance": 0,
-      "updatedAt": "2026-11-28T11:43:35.984Z",
+      "temperatureC": 10,
+      "humidity": 79,
+      "windKmh": 35,
+      "precipitationChance": 46,
+      "updatedAt": "2026-11-29T11:55:29.078Z",
       "forecast30d": [
         {
-          "date": "2026-11-28",
-          "tempMinC": 12,
-          "tempMaxC": 17,
-          "precipitationChance": 0
-        },
-        {
           "date": "2026-11-29",
-          "tempMinC": 9,
+          "tempMinC": 8,
           "tempMaxC": 13,
-          "precipitationChance": 55
+          "precipitationChance": 70
         },
         {
           "date": "2026-11-30",
-          "tempMinC": 7,
+          "tempMinC": 6,
           "tempMaxC": 9,
-          "precipitationChance": 75
+          "precipitationChance": 53
         },
         {
           "date": "2026-12-01",
           "tempMinC": 6,
           "tempMaxC": 7,
-          "precipitationChance": 60
+          "precipitationChance": 53
         },
         {
           "date": "2026-12-02",
-          "tempMinC": 5,
-          "tempMaxC": 7,
-          "precipitationChance": 64
+          "tempMinC": 6,
+          "tempMaxC": 8,
+          "precipitationChance": 89
         },
         {
           "date": "2026-12-03",
-          "tempMinC": 4,
+          "tempMinC": 8,
           "tempMaxC": 9,
-          "precipitationChance": 50
+          "precipitationChance": 91
         },
         {
           "date": "2026-12-04",
-          "tempMinC": 6,
-          "tempMaxC": 9,
-          "precipitationChance": 46
+          "tempMinC": 7,
+          "tempMaxC": 10,
+          "precipitationChance": 42
         },
         {
           "date": "2026-12-05",
-          "tempMinC": 3,
-          "tempMaxC": 7,
+          "tempMinC": 4,
+          "tempMaxC": 8,
           "precipitationChance": 30
         },
         {
           "date": "2026-12-06",
           "tempMinC": 1,
-          "tempMaxC": 6,
-          "precipitationChance": 37
+          "tempMaxC": 8,
+          "precipitationChance": 40
         },
         {
           "date": "2026-12-07",
@@ -74,139 +68,139 @@
         {
           "date": "2026-12-08",
           "tempMinC": -1,
-          "tempMaxC": 6,
-          "precipitationChance": 24
+          "tempMaxC": 7,
+          "precipitationChance": 14
         },
         {
           "date": "2026-12-09",
-          "tempMinC": 4,
+          "tempMinC": 6,
           "tempMaxC": 9,
-          "precipitationChance": 20
+          "precipitationChance": 14
         },
         {
           "date": "2026-12-10",
           "tempMinC": 7,
-          "tempMaxC": 16,
-          "precipitationChance": 16
+          "tempMaxC": 14,
+          "precipitationChance": 20
         },
         {
           "date": "2026-12-11",
-          "tempMinC": 4,
+          "tempMinC": 12,
           "tempMaxC": 15,
-          "precipitationChance": 35
-        },
-        {
-          "date": "2026-12-12",
-          "tempMinC": 3,
-          "tempMaxC": 7,
-          "precipitationChance": 34
-        },
-        {
-          "date": "2026-12-13",
-          "tempMinC": 5,
-          "tempMaxC": 12,
-          "precipitationChance": 27
-        },
-        {
-          "date": "2026-12-14",
-          "tempMinC": 0.2,
-          "tempMaxC": 4.2,
-          "precipitationChance": 36
-        },
-        {
-          "date": "2026-12-15",
-          "tempMinC": -0.7,
-          "tempMaxC": 6.3,
           "precipitationChance": 25
         },
         {
+          "date": "2026-12-12",
+          "tempMinC": 10,
+          "tempMaxC": 14,
+          "precipitationChance": 30
+        },
+        {
+          "date": "2026-12-13",
+          "tempMinC": 8,
+          "tempMaxC": 14,
+          "precipitationChance": 31
+        },
+        {
+          "date": "2026-12-14",
+          "tempMinC": 7,
+          "tempMaxC": 10,
+          "precipitationChance": 31
+        },
+        {
+          "date": "2026-12-15",
+          "tempMinC": -0.8,
+          "tempMaxC": 7.2,
+          "precipitationChance": 15
+        },
+        {
           "date": "2026-12-16",
-          "tempMinC": 3.6,
-          "tempMaxC": 8.6,
-          "precipitationChance": 21
+          "tempMinC": 6.3,
+          "tempMaxC": 9.3,
+          "precipitationChance": 15
         },
         {
           "date": "2026-12-17",
-          "tempMinC": 6.7,
-          "tempMaxC": 15.7,
-          "precipitationChance": 17
+          "tempMinC": 6.6,
+          "tempMaxC": 13.6,
+          "precipitationChance": 21
         },
         {
           "date": "2026-12-18",
-          "tempMinC": 3.9,
-          "tempMaxC": 14.9,
-          "precipitationChance": 36
-        },
-        {
-          "date": "2026-12-19",
-          "tempMinC": 3,
-          "tempMaxC": 7,
-          "precipitationChance": 35
-        },
-        {
-          "date": "2026-12-20",
-          "tempMinC": 5.2,
-          "tempMaxC": 12.2,
-          "precipitationChance": 28
-        },
-        {
-          "date": "2026-12-21",
-          "tempMinC": 0.5,
-          "tempMaxC": 4.5,
-          "precipitationChance": 37
-        },
-        {
-          "date": "2026-12-22",
-          "tempMinC": -1.1,
-          "tempMaxC": 5.9,
+          "tempMinC": 11.7,
+          "tempMaxC": 14.7,
           "precipitationChance": 26
         },
         {
+          "date": "2026-12-19",
+          "tempMinC": 9.9,
+          "tempMaxC": 13.9,
+          "precipitationChance": 31
+        },
+        {
+          "date": "2026-12-20",
+          "tempMinC": 8,
+          "tempMaxC": 14,
+          "precipitationChance": 32
+        },
+        {
+          "date": "2026-12-21",
+          "tempMinC": 7.2,
+          "tempMaxC": 10.2,
+          "precipitationChance": 32
+        },
+        {
+          "date": "2026-12-22",
+          "tempMinC": -0.5,
+          "tempMaxC": 7.5,
+          "precipitationChance": 16
+        },
+        {
           "date": "2026-12-23",
-          "tempMinC": 3.3,
-          "tempMaxC": 8.3,
-          "precipitationChance": 22
+          "tempMinC": 5.9,
+          "tempMaxC": 8.9,
+          "precipitationChance": 16
         },
         {
           "date": "2026-12-24",
-          "tempMinC": 6.6,
-          "tempMaxC": 15.6,
-          "precipitationChance": 18
+          "tempMinC": 6.3,
+          "tempMaxC": 13.3,
+          "precipitationChance": 22
         },
         {
           "date": "2026-12-25",
-          "tempMinC": 3.9,
-          "tempMaxC": 14.9,
-          "precipitationChance": 37
+          "tempMinC": 11.5,
+          "tempMaxC": 14.6,
+          "precipitationChance": 27
         },
         {
           "date": "2026-12-26",
-          "tempMinC": 3.2,
-          "tempMaxC": 7.2,
-          "precipitationChance": 36
+          "tempMinC": 9.9,
+          "tempMaxC": 13.9,
+          "precipitationChance": 32
         },
         {
           "date": "2026-12-27",
-          "tempMinC": 5.5,
-          "tempMaxC": 12.5,
-          "precipitationChance": 29
+          "tempMinC": 8.2,
+          "tempMaxC": 14.2,
+          "precipitationChance": 33
+        },
+        {
+          "date": "2026-12-28",
+          "tempMinC": 7.5,
+          "tempMaxC": 10.5,
+          "precipitationChance": 33
         }
       ]
     },
     "TR-ankara": {
       "locationName": "Ankara",
-      "temperatureC": 11,
-      "humidity": 49,
-      "windKmh": 2,
+      "temperatureC": 13,
+      "humidity": 50,
+      "windKmh": 8,
       "precipitationChance": 0,
-      "updatedAt": "2026-11-28T11:43:36.190Z",
+      "updatedAt": "2026-11-29T11:55:29.274Z",
       "forecast30d": [
-        {
-          "date": "2026-11-28",
-          "tempMinC": 0,
-          "tempMaxC": 11,
-          "precipitationChance": 0
-        },
         {
           "date": "2026-11-29",
           "tempMinC": 1,
@@ -216,810 +210,810 @@
         {
           "date": "2026-11-30",
           "tempMinC": 2,
-          "tempMaxC": 8,
+          "tempMaxC": 7,
           "precipitationChance": 0
         },
         {
           "date": "2026-12-01",
           "tempMinC": 1,
           "tempMaxC": 4,
-          "precipitationChance": 38
+          "precipitationChance": 37
         },
         {
           "date": "2026-12-02",
-          "tempMinC": 0,
+          "tempMinC": 1,
           "tempMaxC": 4,
-          "precipitationChance": 33
+          "precipitationChance": 38
         },
         {
           "date": "2026-12-03",
-          "tempMinC": -1,
-          "tempMaxC": 5,
-          "precipitationChance": 29
+          "tempMinC": 1,
+          "tempMaxC": 6,
+          "precipitationChance": 43
         },
         {
           "date": "2026-12-04",
-          "tempMinC": 1,
-          "tempMaxC": 5,
-          "precipitationChance": 14
+          "tempMinC": 2,
+          "tempMaxC": 8,
+          "precipitationChance": 15
         },
         {
           "date": "2026-12-05",
-          "tempMinC": -3,
-          "tempMaxC": 2,
-          "precipitationChance": 12
+          "tempMinC": -1,
+          "tempMaxC": 6,
+          "precipitationChance": 8
         },
         {
           "date": "2026-12-06",
-          "tempMinC": -5,
-          "tempMaxC": 1,
-          "precipitationChance": 13
+          "tempMinC": -7,
+          "tempMaxC": 3,
+          "precipitationChance": 11
         },
         {
           "date": "2026-12-07",
-          "tempMinC": -6,
-          "tempMaxC": 1,
-          "precipitationChance": 16
+          "tempMinC": -10,
+          "tempMaxC": 0,
+          "precipitationChance": 8
         },
         {
           "date": "2026-12-08",
           "tempMinC": -8,
           "tempMaxC": 0,
-          "precipitationChance": 16
+          "precipitationChance": 8
         },
         {
           "date": "2026-12-09",
-          "tempMinC": -8,
-          "tempMaxC": 3,
-          "precipitationChance": 10
+          "tempMinC": -9,
+          "tempMaxC": 1,
+          "precipitationChance": 8
         },
         {
           "date": "2026-12-10",
-          "tempMinC": 1,
-          "tempMaxC": 8,
-          "precipitationChance": 16
+          "tempMinC": -6,
+          "tempMaxC": 3,
+          "precipitationChance": 18
         },
         {
           "date": "2026-12-11",
-          "tempMinC": 2,
-          "tempMaxC": 10,
-          "precipitationChance": 18
-        },
-        {
-          "date": "2026-12-12",
-          "tempMinC": -4,
-          "tempMaxC": 4,
-          "precipitationChance": 24
-        },
-        {
-          "date": "2026-12-13",
           "tempMinC": -3,
-          "tempMaxC": 4,
-          "precipitationChance": 14
-        },
-        {
-          "date": "2026-12-14",
-          "tempMinC": -5.8,
-          "tempMaxC": 1.2,
-          "precipitationChance": 17
-        },
-        {
-          "date": "2026-12-15",
-          "tempMinC": -7.7,
-          "tempMaxC": 0.3,
-          "precipitationChance": 17
-        },
-        {
-          "date": "2026-12-16",
-          "tempMinC": -8.4,
-          "tempMaxC": 2.6,
-          "precipitationChance": 11
-        },
-        {
-          "date": "2026-12-17",
-          "tempMinC": 0.7,
-          "tempMaxC": 7.7,
-          "precipitationChance": 17
-        },
-        {
-          "date": "2026-12-18",
-          "tempMinC": 1.9,
-          "tempMaxC": 9.9,
-          "precipitationChance": 19
-        },
-        {
-          "date": "2026-12-19",
-          "tempMinC": -4,
-          "tempMaxC": 4,
-          "precipitationChance": 25
-        },
-        {
-          "date": "2026-12-20",
-          "tempMinC": -2.8,
-          "tempMaxC": 4.2,
-          "precipitationChance": 15
-        },
-        {
-          "date": "2026-12-21",
-          "tempMinC": -5.5,
-          "tempMaxC": 1.5,
-          "precipitationChance": 18
-        },
-        {
-          "date": "2026-12-22",
-          "tempMinC": -8.1,
-          "tempMaxC": -0.1,
-          "precipitationChance": 18
-        },
-        {
-          "date": "2026-12-23",
-          "tempMinC": -8.7,
-          "tempMaxC": 2.3,
-          "precipitationChance": 12
-        },
-        {
-          "date": "2026-12-24",
-          "tempMinC": 0.5,
-          "tempMaxC": 7.6,
-          "precipitationChance": 18
-        },
-        {
-          "date": "2026-12-25",
-          "tempMinC": 1.9,
-          "tempMaxC": 9.9,
+          "tempMaxC": 7,
           "precipitationChance": 20
         },
         {
+          "date": "2026-12-12",
+          "tempMinC": -2,
+          "tempMaxC": 7,
+          "precipitationChance": 15
+        },
+        {
+          "date": "2026-12-13",
+          "tempMinC": -2,
+          "tempMaxC": 8,
+          "precipitationChance": 20
+        },
+        {
+          "date": "2026-12-14",
+          "tempMinC": 2,
+          "tempMaxC": 6,
+          "precipitationChance": 24
+        },
+        {
+          "date": "2026-12-15",
+          "tempMinC": -7.8,
+          "tempMaxC": 0.2,
+          "precipitationChance": 9
+        },
+        {
+          "date": "2026-12-16",
+          "tempMinC": -8.7,
+          "tempMaxC": 1.3,
+          "precipitationChance": 9
+        },
+        {
+          "date": "2026-12-17",
+          "tempMinC": -6.4,
+          "tempMaxC": 2.6,
+          "precipitationChance": 19
+        },
+        {
+          "date": "2026-12-18",
+          "tempMinC": -3.3,
+          "tempMaxC": 6.7,
+          "precipitationChance": 21
+        },
+        {
+          "date": "2026-12-19",
+          "tempMinC": -2.1,
+          "tempMaxC": 6.9,
+          "precipitationChance": 16
+        },
+        {
+          "date": "2026-12-20",
+          "tempMinC": -2,
+          "tempMaxC": 8,
+          "precipitationChance": 21
+        },
+        {
+          "date": "2026-12-21",
+          "tempMinC": 2.2,
+          "tempMaxC": 6.2,
+          "precipitationChance": 25
+        },
+        {
+          "date": "2026-12-22",
+          "tempMinC": -7.5,
+          "tempMaxC": 0.5,
+          "precipitationChance": 10
+        },
+        {
+          "date": "2026-12-23",
+          "tempMinC": -9.1,
+          "tempMaxC": 0.9,
+          "precipitationChance": 10
+        },
+        {
+          "date": "2026-12-24",
+          "tempMinC": -6.7,
+          "tempMaxC": 2.3,
+          "precipitationChance": 20
+        },
+        {
+          "date": "2026-12-25",
+          "tempMinC": -3.4,
+          "tempMaxC": 6.6,
+          "precipitationChance": 22
+        },
+        {
           "date": "2026-12-26",
-          "tempMinC": -3.8,
-          "tempMaxC": 4.2,
-          "precipitationChance": 26
+          "tempMinC": -2.1,
+          "tempMaxC": 6.9,
+          "precipitationChance": 17
         },
         {
           "date": "2026-12-27",
-          "tempMinC": -2.5,
-          "tempMaxC": 4.5,
-          "precipitationChance": 16
+          "tempMinC": -1.8,
+          "tempMaxC": 8.2,
+          "precipitationChance": 22
+        },
+        {
+          "date": "2026-12-28",
+          "tempMinC": 2.5,
+          "tempMaxC": 6.5,
+          "precipitationChance": 26
         }
       ]
     },
     "TR-izmir": {
       "locationName": "Izmir",
       "temperatureC": 18,
-      "humidity": 58,
-      "windKmh": 8,
+      "humidity": 49,
+      "windKmh": 21,
       "precipitationChance": 0,
-      "updatedAt": "2026-11-28T11:43:36.395Z",
+      "updatedAt": "2026-11-29T11:55:29.471Z",
       "forecast30d": [
         {
-          "date": "2026-11-28",
-          "tempMinC": 8,
+          "date": "2026-11-29",
+          "tempMinC": 9,
           "tempMaxC": 18,
           "precipitationChance": 0
         },
         {
-          "date": "2026-11-29",
-          "tempMinC": 10,
-          "tempMaxC": 18,
-          "precipitationChance": 3
-        },
-        {
           "date": "2026-11-30",
-          "tempMinC": 10,
+          "tempMinC": 9,
           "tempMaxC": 15,
-          "precipitationChance": 2
+          "precipitationChance": 0
         },
         {
           "date": "2026-12-01",
           "tempMinC": 8,
           "tempMaxC": 11,
-          "precipitationChance": 15
+          "precipitationChance": 19
         },
         {
           "date": "2026-12-02",
-          "tempMinC": 6,
+          "tempMinC": 8,
           "tempMaxC": 11,
-          "precipitationChance": 16
+          "precipitationChance": 13
         },
         {
           "date": "2026-12-03",
-          "tempMinC": 4,
-          "tempMaxC": 10,
-          "precipitationChance": 16
+          "tempMinC": 6,
+          "tempMaxC": 12,
+          "precipitationChance": 20
         },
         {
           "date": "2026-12-04",
-          "tempMinC": 7,
-          "tempMaxC": 12,
-          "precipitationChance": 5
+          "tempMinC": 8,
+          "tempMaxC": 13,
+          "precipitationChance": 13
         },
         {
           "date": "2026-12-05",
-          "tempMinC": 3,
-          "tempMaxC": 10,
-          "precipitationChance": 3
+          "tempMinC": 6,
+          "tempMaxC": 13,
+          "precipitationChance": 0
         },
         {
           "date": "2026-12-06",
           "tempMinC": 1,
-          "tempMaxC": 9,
-          "precipitationChance": 12
+          "tempMaxC": 10,
+          "precipitationChance": 6
         },
         {
           "date": "2026-12-07",
           "tempMinC": 0,
-          "tempMaxC": 7,
-          "precipitationChance": 9
+          "tempMaxC": 6,
+          "precipitationChance": 6
         },
         {
           "date": "2026-12-08",
           "tempMinC": 0,
-          "tempMaxC": 9,
-          "precipitationChance": 10
+          "tempMaxC": 8,
+          "precipitationChance": 5
         },
         {
           "date": "2026-12-09",
-          "tempMinC": 3,
-          "tempMaxC": 11,
+          "tempMinC": 2,
+          "tempMaxC": 13,
           "precipitationChance": 23
         },
         {
           "date": "2026-12-10",
-          "tempMinC": 10,
-          "tempMaxC": 15,
-          "precipitationChance": 32
+          "tempMinC": 9,
+          "tempMaxC": 13,
+          "precipitationChance": 41
         },
         {
           "date": "2026-12-11",
-          "tempMinC": 5,
-          "tempMaxC": 14,
-          "precipitationChance": 42
+          "tempMinC": 12,
+          "tempMaxC": 15,
+          "precipitationChance": 34
         },
         {
           "date": "2026-12-12",
-          "tempMinC": 5,
-          "tempMaxC": 11,
-          "precipitationChance": 37
+          "tempMinC": 12,
+          "tempMaxC": 16,
+          "precipitationChance": 33
         },
         {
           "date": "2026-12-13",
-          "tempMinC": 7,
-          "tempMaxC": 14,
-          "precipitationChance": 35
+          "tempMinC": 10,
+          "tempMaxC": 15,
+          "precipitationChance": 36
         },
         {
           "date": "2026-12-14",
-          "tempMinC": 0.2,
-          "tempMaxC": 7.2,
-          "precipitationChance": 10
+          "tempMinC": 6,
+          "tempMaxC": 13,
+          "precipitationChance": 39
         },
         {
           "date": "2026-12-15",
-          "tempMinC": 0.3,
-          "tempMaxC": 9.3,
-          "precipitationChance": 11
+          "tempMinC": 0.2,
+          "tempMaxC": 8.2,
+          "precipitationChance": 6
         },
         {
           "date": "2026-12-16",
-          "tempMinC": 2.6,
-          "tempMaxC": 10.6,
+          "tempMinC": 2.3,
+          "tempMaxC": 13.3,
           "precipitationChance": 24
         },
         {
           "date": "2026-12-17",
-          "tempMinC": 9.7,
-          "tempMaxC": 14.7,
-          "precipitationChance": 33
+          "tempMinC": 8.6,
+          "tempMaxC": 12.6,
+          "precipitationChance": 42
         },
         {
           "date": "2026-12-18",
-          "tempMinC": 4.9,
-          "tempMaxC": 13.9,
-          "precipitationChance": 43
+          "tempMinC": 11.7,
+          "tempMaxC": 14.7,
+          "precipitationChance": 35
         },
         {
           "date": "2026-12-19",
-          "tempMinC": 5,
-          "tempMaxC": 11,
-          "precipitationChance": 38
+          "tempMinC": 11.9,
+          "tempMaxC": 15.9,
+          "precipitationChance": 34
         },
         {
           "date": "2026-12-20",
-          "tempMinC": 7.2,
-          "tempMaxC": 14.2,
-          "precipitationChance": 36
+          "tempMinC": 10,
+          "tempMaxC": 15,
+          "precipitationChance": 37
         },
         {
           "date": "2026-12-21",
-          "tempMinC": 0.5,
-          "tempMaxC": 7.5,
-          "precipitationChance": 11
+          "tempMinC": 6.2,
+          "tempMaxC": 13.2,
+          "precipitationChance": 40
         },
         {
           "date": "2026-12-22",
-          "tempMinC": -0.1,
-          "tempMaxC": 8.9,
-          "precipitationChance": 12
+          "tempMinC": 0.5,
+          "tempMaxC": 8.5,
+          "precipitationChance": 7
         },
         {
           "date": "2026-12-23",
-          "tempMinC": 2.3,
-          "tempMaxC": 10.3,
+          "tempMinC": 1.9,
+          "tempMaxC": 12.9,
           "precipitationChance": 25
         },
         {
           "date": "2026-12-24",
-          "tempMinC": 9.5,
-          "tempMaxC": 14.6,
-          "precipitationChance": 34
+          "tempMinC": 8.3,
+          "tempMaxC": 12.3,
+          "precipitationChance": 43
         },
         {
           "date": "2026-12-25",
-          "tempMinC": 4.9,
-          "tempMaxC": 13.9,
-          "precipitationChance": 44
+          "tempMinC": 11.5,
+          "tempMaxC": 14.6,
+          "precipitationChance": 36
         },
         {
           "date": "2026-12-26",
-          "tempMinC": 5.2,
-          "tempMaxC": 11.2,
-          "precipitationChance": 39
+          "tempMinC": 11.9,
+          "tempMaxC": 15.9,
+          "precipitationChance": 35
         },
         {
           "date": "2026-12-27",
-          "tempMinC": 7.5,
-          "tempMaxC": 14.5,
-          "precipitationChance": 37
+          "tempMinC": 10.2,
+          "tempMaxC": 15.2,
+          "precipitationChance": 38
+        },
+        {
+          "date": "2026-12-28",
+          "tempMinC": 6.5,
+          "tempMaxC": 13.5,
+          "precipitationChance": 41
         }
       ]
     },
     "US-california": {
       "locationName": "California",
-      "temperatureC": 9,
-      "humidity": 100,
-      "windKmh": 2,
+      "temperatureC": 10,
+      "humidity": 74,
+      "windKmh": 15,
       "precipitationChance": 0,
-      "updatedAt": "2026-11-28T11:43:36.601Z",
+      "updatedAt": "2026-11-29T11:55:29.668Z",
       "forecast30d": [
         {
-          "date": "2026-11-28",
-          "tempMinC": 9,
-          "tempMaxC": 17,
-          "precipitationChance": 1
-        },
-        {
           "date": "2026-11-29",
-          "tempMinC": 11,
-          "tempMaxC": 18,
-          "precipitationChance": 83
+          "tempMinC": 7,
+          "tempMaxC": 19,
+          "precipitationChance": 70
         },
         {
           "date": "2026-11-30",
-          "tempMinC": 13,
-          "tempMaxC": 20,
-          "precipitationChance": 83
+          "tempMinC": 12,
+          "tempMaxC": 16,
+          "precipitationChance": 74
         },
         {
           "date": "2026-12-01",
-          "tempMinC": 10,
+          "tempMinC": 11,
           "tempMaxC": 15,
-          "precipitationChance": 77
+          "precipitationChance": 74
         },
         {
           "date": "2026-12-02",
-          "tempMinC": 8,
-          "tempMaxC": 15,
-          "precipitationChance": 16
+          "tempMinC": 9,
+          "tempMaxC": 14,
+          "precipitationChance": 2
         },
         {
           "date": "2026-12-03",
-          "tempMinC": 9,
-          "tempMaxC": 18,
-          "precipitationChance": 15
+          "tempMinC": 8,
+          "tempMaxC": 17,
+          "precipitationChance": 27
         },
         {
           "date": "2026-12-04",
-          "tempMinC": 12,
+          "tempMinC": 11,
           "tempMaxC": 17,
-          "precipitationChance": 21
+          "precipitationChance": 43
         },
         {
           "date": "2026-12-05",
-          "tempMinC": 8,
-          "tempMaxC": 14,
-          "precipitationChance": 24
+          "tempMinC": 9,
+          "tempMaxC": 12,
+          "precipitationChance": 33
         },
         {
           "date": "2026-12-06",
-          "tempMinC": 7,
-          "tempMaxC": 10,
-          "precipitationChance": 23
+          "tempMinC": 8,
+          "tempMaxC": 11,
+          "precipitationChance": 36
         },
         {
           "date": "2026-12-07",
-          "tempMinC": 5,
-          "tempMaxC": 11,
-          "precipitationChance": 17
+          "tempMinC": 8,
+          "tempMaxC": 13,
+          "precipitationChance": 21
         },
         {
           "date": "2026-12-08",
-          "tempMinC": 3,
-          "tempMaxC": 11,
-          "precipitationChance": 11
+          "tempMinC": 6,
+          "tempMaxC": 14,
+          "precipitationChance": 12
         },
         {
           "date": "2026-12-09",
-          "tempMinC": 3,
-          "tempMaxC": 11,
-          "precipitationChance": 6
+          "tempMinC": 4,
+          "tempMaxC": 12,
+          "precipitationChance": 9
         },
         {
           "date": "2026-12-10",
           "tempMinC": 4,
-          "tempMaxC": 12,
-          "precipitationChance": 13
-        },
-        {
-          "date": "2026-12-11",
-          "tempMinC": 6,
           "tempMaxC": 13,
-          "precipitationChance": 13
-        },
-        {
-          "date": "2026-12-12",
-          "tempMinC": 3,
-          "tempMaxC": 10,
-          "precipitationChance": 10
-        },
-        {
-          "date": "2026-12-13",
-          "tempMinC": 0,
-          "tempMaxC": 0,
-          "precipitationChance": 13
-        },
-        {
-          "date": "2026-12-14",
-          "tempMinC": 5.2,
-          "tempMaxC": 11.2,
-          "precipitationChance": 18
-        },
-        {
-          "date": "2026-12-15",
-          "tempMinC": 3.3,
-          "tempMaxC": 11.3,
-          "precipitationChance": 12
-        },
-        {
-          "date": "2026-12-16",
-          "tempMinC": 2.6,
-          "tempMaxC": 10.6,
-          "precipitationChance": 7
-        },
-        {
-          "date": "2026-12-17",
-          "tempMinC": 3.7,
-          "tempMaxC": 11.7,
-          "precipitationChance": 14
-        },
-        {
-          "date": "2026-12-18",
-          "tempMinC": 5.9,
-          "tempMaxC": 12.9,
-          "precipitationChance": 14
-        },
-        {
-          "date": "2026-12-19",
-          "tempMinC": 3,
-          "tempMaxC": 10,
           "precipitationChance": 11
         },
         {
-          "date": "2026-12-20",
-          "tempMinC": 0.2,
-          "tempMaxC": 0.2,
-          "precipitationChance": 14
+          "date": "2026-12-11",
+          "tempMinC": 5,
+          "tempMaxC": 14,
+          "precipitationChance": 17
         },
         {
-          "date": "2026-12-21",
-          "tempMinC": 5.5,
-          "tempMaxC": 11.5,
-          "precipitationChance": 19
+          "date": "2026-12-12",
+          "tempMinC": 5,
+          "tempMaxC": 14,
+          "precipitationChance": 16
         },
         {
-          "date": "2026-12-22",
-          "tempMinC": 2.8,
-          "tempMaxC": 10.9,
+          "date": "2026-12-13",
+          "tempMinC": 4,
+          "tempMaxC": 13,
+          "precipitationChance": 17
+        },
+        {
+          "date": "2026-12-14",
+          "tempMinC": 0,
+          "tempMaxC": 0,
+          "precipitationChance": 26
+        },
+        {
+          "date": "2026-12-15",
+          "tempMinC": 6.2,
+          "tempMaxC": 14.2,
           "precipitationChance": 13
         },
         {
-          "date": "2026-12-23",
-          "tempMinC": 2.3,
-          "tempMaxC": 10.3,
-          "precipitationChance": 8
+          "date": "2026-12-16",
+          "tempMinC": 4.3,
+          "tempMaxC": 12.3,
+          "precipitationChance": 10
         },
         {
-          "date": "2026-12-24",
+          "date": "2026-12-17",
           "tempMinC": 3.6,
-          "tempMaxC": 11.5,
-          "precipitationChance": 15
-        },
-        {
-          "date": "2026-12-25",
-          "tempMinC": 5.9,
-          "tempMaxC": 12.9,
-          "precipitationChance": 15
-        },
-        {
-          "date": "2026-12-26",
-          "tempMinC": 3.2,
-          "tempMaxC": 10.2,
+          "tempMaxC": 12.6,
           "precipitationChance": 12
         },
         {
+          "date": "2026-12-18",
+          "tempMinC": 4.7,
+          "tempMaxC": 13.7,
+          "precipitationChance": 18
+        },
+        {
+          "date": "2026-12-19",
+          "tempMinC": 4.9,
+          "tempMaxC": 13.9,
+          "precipitationChance": 17
+        },
+        {
+          "date": "2026-12-20",
+          "tempMinC": 4,
+          "tempMaxC": 13,
+          "precipitationChance": 18
+        },
+        {
+          "date": "2026-12-21",
+          "tempMinC": 0.2,
+          "tempMaxC": 0.2,
+          "precipitationChance": 27
+        },
+        {
+          "date": "2026-12-22",
+          "tempMinC": 6.5,
+          "tempMaxC": 14.5,
+          "precipitationChance": 14
+        },
+        {
+          "date": "2026-12-23",
+          "tempMinC": 3.9,
+          "tempMaxC": 11.9,
+          "precipitationChance": 11
+        },
+        {
+          "date": "2026-12-24",
+          "tempMinC": 3.3,
+          "tempMaxC": 12.3,
+          "precipitationChance": 13
+        },
+        {
+          "date": "2026-12-25",
+          "tempMinC": 4.6,
+          "tempMaxC": 13.6,
+          "precipitationChance": 19
+        },
+        {
+          "date": "2026-12-26",
+          "tempMinC": 4.9,
+          "tempMaxC": 13.9,
+          "precipitationChance": 18
+        },
+        {
           "date": "2026-12-27",
+          "tempMinC": 4.2,
+          "tempMaxC": 13.2,
+          "precipitationChance": 19
+        },
+        {
+          "date": "2026-12-28",
           "tempMinC": 0.5,
           "tempMaxC": 0.5,
-          "precipitationChance": 15
+          "precipitationChance": 28
         }
       ]
     },
     "US-iowa": {
       "locationName": "Iowa",
-      "temperatureC": 0,
-      "humidity": 80,
-      "windKmh": 7,
-      "precipitationChance": 0,
-      "updatedAt": "2026-11-28T11:43:36.807Z",
+      "temperatureC": 3,
+      "humidity": 77,
+      "windKmh": 22,
+      "precipitationChance": 5,
+      "updatedAt": "2026-11-29T11:55:29.864Z",
       "forecast30d": [
         {
-          "date": "2026-11-28",
-          "tempMinC": -2,
-          "tempMaxC": 13,
-          "precipitationChance": 54
-        },
-        {
           "date": "2026-11-29",
-          "tempMinC": -3,
-          "tempMaxC": 5,
-          "precipitationChance": 67
+          "tempMinC": 2,
+          "tempMaxC": 7,
+          "precipitationChance": 40
         },
         {
           "date": "2026-11-30",
-          "tempMinC": -1,
+          "tempMinC": -3,
           "tempMaxC": 7,
           "precipitationChance": 0
         },
         {
           "date": "2026-12-01",
           "tempMinC": 2,
-          "tempMaxC": 9,
+          "tempMaxC": 10,
           "precipitationChance": 0
         },
         {
           "date": "2026-12-02",
           "tempMinC": 5,
           "tempMaxC": 12,
-          "precipitationChance": 2
+          "precipitationChance": 0
         },
         {
           "date": "2026-12-03",
-          "tempMinC": 4,
-          "tempMaxC": 9,
-          "precipitationChance": 46
+          "tempMinC": 7,
+          "tempMaxC": 11,
+          "precipitationChance": 40
         },
         {
           "date": "2026-12-04",
-          "tempMinC": 3,
-          "tempMaxC": 5,
-          "precipitationChance": 49
+          "tempMinC": 4,
+          "tempMaxC": 8,
+          "precipitationChance": 53
         },
         {
           "date": "2026-12-05",
-          "tempMinC": 1,
+          "tempMinC": 2,
           "tempMaxC": 6,
-          "precipitationChance": 9
+          "precipitationChance": 4
         },
         {
           "date": "2026-12-06",
-          "tempMinC": 0,
-          "tempMaxC": 6,
-          "precipitationChance": 15
+          "tempMinC": 2,
+          "tempMaxC": 3,
+          "precipitationChance": 24
         },
         {
           "date": "2026-12-07",
-          "tempMinC": 4,
-          "tempMaxC": 5,
-          "precipitationChance": 14
+          "tempMinC": 2,
+          "tempMaxC": 3,
+          "precipitationChance": 15
         },
         {
           "date": "2026-12-08",
-          "tempMinC": -2,
+          "tempMinC": 1,
           "tempMaxC": 5,
-          "precipitationChance": 20
-        },
-        {
-          "date": "2026-12-09",
-          "tempMinC": -3,
-          "tempMaxC": 2,
-          "precipitationChance": 11
-        },
-        {
-          "date": "2026-12-10",
-          "tempMinC": -1,
-          "tempMaxC": 2,
-          "precipitationChance": 25
-        },
-        {
-          "date": "2026-12-11",
-          "tempMinC": -4,
-          "tempMaxC": 1,
-          "precipitationChance": 26
-        },
-        {
-          "date": "2026-12-12",
-          "tempMinC": -5,
-          "tempMaxC": 1,
-          "precipitationChance": 16
-        },
-        {
-          "date": "2026-12-13",
-          "tempMinC": 0,
-          "tempMaxC": 5,
-          "precipitationChance": 13
-        },
-        {
-          "date": "2026-12-14",
-          "tempMinC": 4.2,
-          "tempMaxC": 5.2,
-          "precipitationChance": 15
-        },
-        {
-          "date": "2026-12-15",
-          "tempMinC": -1.7,
-          "tempMaxC": 5.3,
-          "precipitationChance": 21
-        },
-        {
-          "date": "2026-12-16",
-          "tempMinC": -3.4,
-          "tempMaxC": 1.6,
-          "precipitationChance": 12
-        },
-        {
-          "date": "2026-12-17",
-          "tempMinC": -1.3,
-          "tempMaxC": 1.7,
-          "precipitationChance": 26
-        },
-        {
-          "date": "2026-12-18",
-          "tempMinC": -4.1,
-          "tempMaxC": 0.9,
-          "precipitationChance": 27
-        },
-        {
-          "date": "2026-12-19",
-          "tempMinC": -5,
-          "tempMaxC": 1,
-          "precipitationChance": 17
-        },
-        {
-          "date": "2026-12-20",
-          "tempMinC": 0.2,
-          "tempMaxC": 5.2,
-          "precipitationChance": 14
-        },
-        {
-          "date": "2026-12-21",
-          "tempMinC": 4.5,
-          "tempMaxC": 5.5,
-          "precipitationChance": 16
-        },
-        {
-          "date": "2026-12-22",
-          "tempMinC": -2.1,
-          "tempMaxC": 4.9,
-          "precipitationChance": 22
-        },
-        {
-          "date": "2026-12-23",
-          "tempMinC": -3.7,
-          "tempMaxC": 1.3,
-          "precipitationChance": 13
-        },
-        {
-          "date": "2026-12-24",
-          "tempMinC": -1.4,
-          "tempMaxC": 1.6,
-          "precipitationChance": 27
-        },
-        {
-          "date": "2026-12-25",
-          "tempMinC": -4.1,
-          "tempMaxC": 0.9,
-          "precipitationChance": 28
-        },
-        {
-          "date": "2026-12-26",
-          "tempMinC": -4.8,
-          "tempMaxC": 1.2,
           "precipitationChance": 18
         },
         {
-          "date": "2026-12-27",
-          "tempMinC": 0.5,
-          "tempMaxC": 5.5,
+          "date": "2026-12-09",
+          "tempMinC": -1,
+          "tempMaxC": 6,
+          "precipitationChance": 17
+        },
+        {
+          "date": "2026-12-10",
+          "tempMinC": 1,
+          "tempMaxC": 8,
+          "precipitationChance": 14
+        },
+        {
+          "date": "2026-12-11",
+          "tempMinC": 4,
+          "tempMaxC": 9,
+          "precipitationChance": 13
+        },
+        {
+          "date": "2026-12-12",
+          "tempMinC": 4,
+          "tempMaxC": 12,
+          "precipitationChance": 26
+        },
+        {
+          "date": "2026-12-13",
+          "tempMinC": -3,
+          "tempMaxC": 9,
+          "precipitationChance": 26
+        },
+        {
+          "date": "2026-12-14",
+          "tempMinC": -4,
+          "tempMaxC": 0,
+          "precipitationChance": 26
+        },
+        {
+          "date": "2026-12-15",
+          "tempMinC": 1.2,
+          "tempMaxC": 5.2,
+          "precipitationChance": 19
+        },
+        {
+          "date": "2026-12-16",
+          "tempMinC": -0.7,
+          "tempMaxC": 6.3,
+          "precipitationChance": 18
+        },
+        {
+          "date": "2026-12-17",
+          "tempMinC": 0.6,
+          "tempMaxC": 7.6,
           "precipitationChance": 15
+        },
+        {
+          "date": "2026-12-18",
+          "tempMinC": 3.7,
+          "tempMaxC": 8.7,
+          "precipitationChance": 14
+        },
+        {
+          "date": "2026-12-19",
+          "tempMinC": 3.9,
+          "tempMaxC": 11.9,
+          "precipitationChance": 27
+        },
+        {
+          "date": "2026-12-20",
+          "tempMinC": -3,
+          "tempMaxC": 9,
+          "precipitationChance": 27
+        },
+        {
+          "date": "2026-12-21",
+          "tempMinC": -3.8,
+          "tempMaxC": 0.2,
+          "precipitationChance": 27
+        },
+        {
+          "date": "2026-12-22",
+          "tempMinC": 1.5,
+          "tempMaxC": 5.5,
+          "precipitationChance": 20
+        },
+        {
+          "date": "2026-12-23",
+          "tempMinC": -1.1,
+          "tempMaxC": 5.9,
+          "precipitationChance": 19
+        },
+        {
+          "date": "2026-12-24",
+          "tempMinC": 0.3,
+          "tempMaxC": 7.3,
+          "precipitationChance": 16
+        },
+        {
+          "date": "2026-12-25",
+          "tempMinC": 3.6,
+          "tempMaxC": 8.5,
+          "precipitationChance": 15
+        },
+        {
+          "date": "2026-12-26",
+          "tempMinC": 3.9,
+          "tempMaxC": 11.9,
+          "precipitationChance": 28
+        },
+        {
+          "date": "2026-12-27",
+          "tempMinC": -2.8,
+          "tempMaxC": 9.2,
+          "precipitationChance": 28
+        },
+        {
+          "date": "2026-12-28",
+          "tempMinC": -3.5,
+          "tempMaxC": 0.5,
+          "precipitationChance": 28
         }
       ]
     },
     "BR-sao-paulo": {
       "locationName": "Sao Paulo",
-      "temperatureC": 19,
-      "humidity": 87,
-      "windKmh": 7,
-      "precipitationChance": 96,
-      "updatedAt": "2026-11-28T11:43:37.012Z",
+      "temperatureC": 22,
+      "humidity": 78,
+      "windKmh": 10,
+      "precipitationChance": 45,
+      "updatedAt": "2026-11-29T11:55:30.059Z",
       "forecast30d": [
-        {
-          "date": "2026-11-28",
-          "tempMinC": 17,
-          "tempMaxC": 22,
-          "precipitationChance": 100
-        },
         {
           "date": "2026-11-29",
           "tempMinC": 18,
-          "tempMaxC": 24,
-          "precipitationChance": 73
+          "tempMaxC": 25,
+          "precipitationChance": 80
         },
         {
           "date": "2026-11-30",
           "tempMinC": 18,
-          "tempMaxC": 25,
-          "precipitationChance": 88
+          "tempMaxC": 26,
+          "precipitationChance": 100
         },
         {
           "date": "2026-12-01",
           "tempMinC": 19,
           "tempMaxC": 27,
-          "precipitationChance": 96
+          "precipitationChance": 100
         },
         {
           "date": "2026-12-02",
-          "tempMinC": 20,
-          "tempMaxC": 28,
-          "precipitationChance": 93
+          "tempMinC": 21,
+          "tempMaxC": 27,
+          "precipitationChance": 98
         },
         {
           "date": "2026-12-03",
-          "tempMinC": 17,
+          "tempMinC": 18,
           "tempMaxC": 23,
-          "precipitationChance": 76
+          "precipitationChance": 88
         },
         {
           "date": "2026-12-04",
-          "tempMinC": 16,
+          "tempMinC": 17,
           "tempMaxC": 21,
-          "precipitationChance": 11
+          "precipitationChance": 22
         },
         {
           "date": "2026-12-05",
-          "tempMinC": 16,
-          "tempMaxC": 22,
-          "precipitationChance": 29
+          "tempMinC": 17,
+          "tempMaxC": 20,
+          "precipitationChance": 85
         },
         {
           "date": "2026-12-06",
-          "tempMinC": 17,
+          "tempMinC": 19,
           "tempMaxC": 24,
-          "precipitationChance": 86
+          "precipitationChance": 98
         },
         {
           "date": "2026-12-07",
-          "tempMinC": 20,
-          "tempMaxC": 29,
-          "precipitationChance": 91
+          "tempMinC": 19,
+          "tempMaxC": 27,
+          "precipitationChance": 82
         },
         {
           "date": "2026-12-08",
@@ -1029,144 +1023,144 @@
         },
         {
           "date": "2026-12-09",
-          "tempMinC": 19,
-          "tempMaxC": 28,
-          "precipitationChance": 60
+          "tempMinC": 20,
+          "tempMaxC": 30,
+          "precipitationChance": 76
         },
         {
           "date": "2026-12-10",
-          "tempMinC": 19,
-          "tempMaxC": 25,
-          "precipitationChance": 69
-        },
-        {
-          "date": "2026-12-11",
-          "tempMinC": 16,
-          "tempMaxC": 23,
+          "tempMinC": 20,
+          "tempMaxC": 28,
           "precipitationChance": 72
         },
         {
+          "date": "2026-12-11",
+          "tempMinC": 20,
+          "tempMaxC": 26,
+          "precipitationChance": 76
+        },
+        {
           "date": "2026-12-12",
-          "tempMinC": 16,
-          "tempMaxC": 22,
-          "precipitationChance": 68
+          "tempMinC": 20,
+          "tempMaxC": 27,
+          "precipitationChance": 80
         },
         {
           "date": "2026-12-13",
-          "tempMinC": 20,
-          "tempMaxC": 26,
-          "precipitationChance": 75
+          "tempMinC": 19,
+          "tempMaxC": 27,
+          "precipitationChance": 74
         },
         {
           "date": "2026-12-14",
-          "tempMinC": 20.2,
-          "tempMaxC": 29.2,
-          "precipitationChance": 92
+          "tempMinC": 19,
+          "tempMaxC": 26,
+          "precipitationChance": 73
         },
         {
           "date": "2026-12-15",
-          "tempMinC": 19.3,
-          "tempMaxC": 29.3,
+          "tempMinC": 19.2,
+          "tempMaxC": 29.2,
           "precipitationChance": 74
         },
         {
           "date": "2026-12-16",
-          "tempMinC": 18.6,
-          "tempMaxC": 27.6,
-          "precipitationChance": 61
+          "tempMinC": 20.3,
+          "tempMaxC": 30.3,
+          "precipitationChance": 77
         },
         {
           "date": "2026-12-17",
-          "tempMinC": 18.7,
-          "tempMaxC": 24.7,
-          "precipitationChance": 70
-        },
-        {
-          "date": "2026-12-18",
-          "tempMinC": 15.9,
-          "tempMaxC": 22.9,
+          "tempMinC": 19.6,
+          "tempMaxC": 27.6,
           "precipitationChance": 73
         },
         {
+          "date": "2026-12-18",
+          "tempMinC": 19.7,
+          "tempMaxC": 25.7,
+          "precipitationChance": 77
+        },
+        {
           "date": "2026-12-19",
-          "tempMinC": 16,
-          "tempMaxC": 22,
-          "precipitationChance": 69
+          "tempMinC": 19.9,
+          "tempMaxC": 26.9,
+          "precipitationChance": 81
         },
         {
           "date": "2026-12-20",
-          "tempMinC": 20.2,
-          "tempMaxC": 26.2,
-          "precipitationChance": 76
+          "tempMinC": 19,
+          "tempMaxC": 27,
+          "precipitationChance": 75
         },
         {
           "date": "2026-12-21",
-          "tempMinC": 20.5,
-          "tempMaxC": 29.5,
-          "precipitationChance": 93
+          "tempMinC": 19.2,
+          "tempMaxC": 26.2,
+          "precipitationChance": 74
         },
         {
           "date": "2026-12-22",
-          "tempMinC": 18.9,
-          "tempMaxC": 28.9,
+          "tempMinC": 19.5,
+          "tempMaxC": 29.5,
           "precipitationChance": 75
         },
         {
           "date": "2026-12-23",
-          "tempMinC": 18.3,
-          "tempMaxC": 27.3,
-          "precipitationChance": 62
+          "tempMinC": 19.9,
+          "tempMaxC": 29.9,
+          "precipitationChance": 78
         },
         {
           "date": "2026-12-24",
-          "tempMinC": 18.6,
-          "tempMaxC": 24.6,
-          "precipitationChance": 71
-        },
-        {
-          "date": "2026-12-25",
-          "tempMinC": 15.9,
-          "tempMaxC": 22.9,
+          "tempMinC": 19.3,
+          "tempMaxC": 27.3,
           "precipitationChance": 74
         },
         {
+          "date": "2026-12-25",
+          "tempMinC": 19.6,
+          "tempMaxC": 25.6,
+          "precipitationChance": 78
+        },
+        {
           "date": "2026-12-26",
-          "tempMinC": 16.2,
-          "tempMaxC": 22.2,
-          "precipitationChance": 70
+          "tempMinC": 19.9,
+          "tempMaxC": 26.9,
+          "precipitationChance": 82
         },
         {
           "date": "2026-12-27",
-          "tempMinC": 20.5,
+          "tempMinC": 19.2,
+          "tempMaxC": 27.2,
+          "precipitationChance": 76
+        },
+        {
+          "date": "2026-12-28",
+          "tempMinC": 19.5,
           "tempMaxC": 26.5,
-          "precipitationChance": 77
+          "precipitationChance": 75
         }
       ]
     },
     "IN-punjab": {
       "locationName": "Punjab",
-      "temperatureC": 20,
-      "humidity": 71,
+      "temperatureC": 19,
+      "humidity": 72,
       "windKmh": 2,
       "precipitationChance": 0,
-      "updatedAt": "2026-11-28T11:43:37.219Z",
+      "updatedAt": "2026-11-29T11:55:30.260Z",
       "forecast30d": [
-        {
-          "date": "2026-11-28",
-          "tempMinC": 11,
-          "tempMaxC": 23,
-          "precipitationChance": 0
-        },
         {
           "date": "2026-11-29",
           "tempMinC": 11,
-          "tempMaxC": 23,
+          "tempMaxC": 22,
           "precipitationChance": 0
         },
         {
           "date": "2026-11-30",
           "tempMinC": 11,
-          "tempMaxC": 23,
+          "tempMaxC": 22,
           "precipitationChance": 0
         },
         {
@@ -1183,27 +1177,27 @@
         },
         {
           "date": "2026-12-03",
-          "tempMinC": 11,
+          "tempMinC": 12,
           "tempMaxC": 21,
           "precipitationChance": 0
         },
         {
           "date": "2026-12-04",
           "tempMinC": 11,
-          "tempMaxC": 19,
-          "precipitationChance": 4
+          "tempMaxC": 20,
+          "precipitationChance": 2
         },
         {
           "date": "2026-12-05",
           "tempMinC": 11,
-          "tempMaxC": 20,
-          "precipitationChance": 5
+          "tempMaxC": 21,
+          "precipitationChance": 6
         },
         {
           "date": "2026-12-06",
-          "tempMinC": 10,
+          "tempMinC": 11,
           "tempMaxC": 21,
-          "precipitationChance": 4
+          "precipitationChance": 10
         },
         {
           "date": "2026-12-07",
@@ -1219,335 +1213,335 @@
         },
         {
           "date": "2026-12-09",
-          "tempMinC": 10,
+          "tempMinC": 12,
           "tempMaxC": 21,
-          "precipitationChance": 22
+          "precipitationChance": 24
         },
         {
           "date": "2026-12-10",
-          "tempMinC": 11,
-          "tempMaxC": 19,
+          "tempMinC": 12,
+          "tempMaxC": 20,
           "precipitationChance": 22
         },
         {
           "date": "2026-12-11",
-          "tempMinC": 10,
-          "tempMaxC": 19,
-          "precipitationChance": 25
+          "tempMinC": 6,
+          "tempMaxC": 18,
+          "precipitationChance": 21
         },
         {
           "date": "2026-12-12",
-          "tempMinC": 7,
-          "tempMaxC": 16,
-          "precipitationChance": 14
-        },
-        {
-          "date": "2026-12-13",
-          "tempMinC": 7,
-          "tempMaxC": 23,
-          "precipitationChance": 19
-        },
-        {
-          "date": "2026-12-14",
-          "tempMinC": 10.2,
-          "tempMaxC": 21.2,
-          "precipitationChance": 9
-        },
-        {
-          "date": "2026-12-15",
-          "tempMinC": 11.3,
-          "tempMaxC": 21.3,
-          "precipitationChance": 17
-        },
-        {
-          "date": "2026-12-16",
-          "tempMinC": 9.6,
-          "tempMaxC": 20.6,
-          "precipitationChance": 23
-        },
-        {
-          "date": "2026-12-17",
-          "tempMinC": 10.7,
-          "tempMaxC": 18.7,
-          "precipitationChance": 23
-        },
-        {
-          "date": "2026-12-18",
-          "tempMinC": 9.9,
-          "tempMaxC": 18.9,
-          "precipitationChance": 26
-        },
-        {
-          "date": "2026-12-19",
-          "tempMinC": 7,
-          "tempMaxC": 16,
-          "precipitationChance": 15
-        },
-        {
-          "date": "2026-12-20",
-          "tempMinC": 7.2,
-          "tempMaxC": 23.2,
-          "precipitationChance": 20
-        },
-        {
-          "date": "2026-12-21",
-          "tempMinC": 10.5,
-          "tempMaxC": 21.5,
-          "precipitationChance": 10
-        },
-        {
-          "date": "2026-12-22",
-          "tempMinC": 10.9,
-          "tempMaxC": 20.9,
-          "precipitationChance": 18
-        },
-        {
-          "date": "2026-12-23",
-          "tempMinC": 9.3,
-          "tempMaxC": 20.3,
-          "precipitationChance": 24
-        },
-        {
-          "date": "2026-12-24",
-          "tempMinC": 10.5,
-          "tempMaxC": 18.6,
-          "precipitationChance": 24
-        },
-        {
-          "date": "2026-12-25",
-          "tempMinC": 9.9,
-          "tempMaxC": 18.9,
-          "precipitationChance": 27
-        },
-        {
-          "date": "2026-12-26",
-          "tempMinC": 7.2,
-          "tempMaxC": 16.2,
-          "precipitationChance": 16
-        },
-        {
-          "date": "2026-12-27",
-          "tempMinC": 7.5,
-          "tempMaxC": 23.5,
-          "precipitationChance": 21
-        }
-      ]
-    },
-    "ES-andalusia": {
-      "locationName": "Andalusia",
-      "temperatureC": 16,
-      "humidity": 59,
-      "windKmh": 9,
-      "precipitationChance": 0,
-      "updatedAt": "2026-11-28T11:43:37.425Z",
-      "forecast30d": [
-        {
-          "date": "2026-11-28",
-          "tempMinC": 9,
-          "tempMaxC": 19,
-          "precipitationChance": 0
-        },
-        {
-          "date": "2026-11-29",
-          "tempMinC": 9,
-          "tempMaxC": 18,
-          "precipitationChance": 0
-        },
-        {
-          "date": "2026-11-30",
-          "tempMinC": 8,
-          "tempMaxC": 18,
-          "precipitationChance": 0
-        },
-        {
-          "date": "2026-12-01",
-          "tempMinC": 6,
-          "tempMaxC": 19,
-          "precipitationChance": 0
-        },
-        {
-          "date": "2026-12-02",
-          "tempMinC": 8,
-          "tempMaxC": 20,
-          "precipitationChance": 0
-        },
-        {
-          "date": "2026-12-03",
-          "tempMinC": 10,
-          "tempMaxC": 20,
-          "precipitationChance": 0
-        },
-        {
-          "date": "2026-12-04",
-          "tempMinC": 9,
-          "tempMaxC": 19,
-          "precipitationChance": 0
-        },
-        {
-          "date": "2026-12-05",
-          "tempMinC": 6,
-          "tempMaxC": 18,
-          "precipitationChance": 0
-        },
-        {
-          "date": "2026-12-06",
-          "tempMinC": 9,
-          "tempMaxC": 19,
-          "precipitationChance": 3
-        },
-        {
-          "date": "2026-12-07",
-          "tempMinC": 9,
-          "tempMaxC": 18,
-          "precipitationChance": 7
-        },
-        {
-          "date": "2026-12-08",
-          "tempMinC": 7,
-          "tempMaxC": 16,
-          "precipitationChance": 10
-        },
-        {
-          "date": "2026-12-09",
-          "tempMinC": 4,
-          "tempMaxC": 15,
-          "precipitationChance": 10
-        },
-        {
-          "date": "2026-12-10",
           "tempMinC": 5,
           "tempMaxC": 17,
           "precipitationChance": 10
         },
         {
+          "date": "2026-12-13",
+          "tempMinC": 4,
+          "tempMaxC": 17,
+          "precipitationChance": 6
+        },
+        {
+          "date": "2026-12-14",
+          "tempMinC": 4,
+          "tempMaxC": 26,
+          "precipitationChance": 6
+        },
+        {
+          "date": "2026-12-15",
+          "tempMinC": 11.2,
+          "tempMaxC": 21.2,
+          "precipitationChance": 17
+        },
+        {
+          "date": "2026-12-16",
+          "tempMinC": 12.3,
+          "tempMaxC": 21.3,
+          "precipitationChance": 25
+        },
+        {
+          "date": "2026-12-17",
+          "tempMinC": 11.6,
+          "tempMaxC": 19.6,
+          "precipitationChance": 23
+        },
+        {
+          "date": "2026-12-18",
+          "tempMinC": 5.7,
+          "tempMaxC": 17.7,
+          "precipitationChance": 22
+        },
+        {
+          "date": "2026-12-19",
+          "tempMinC": 4.9,
+          "tempMaxC": 16.9,
+          "precipitationChance": 11
+        },
+        {
+          "date": "2026-12-20",
+          "tempMinC": 4,
+          "tempMaxC": 17,
+          "precipitationChance": 7
+        },
+        {
+          "date": "2026-12-21",
+          "tempMinC": 4.2,
+          "tempMaxC": 26.2,
+          "precipitationChance": 7
+        },
+        {
+          "date": "2026-12-22",
+          "tempMinC": 11.5,
+          "tempMaxC": 21.5,
+          "precipitationChance": 18
+        },
+        {
+          "date": "2026-12-23",
+          "tempMinC": 11.9,
+          "tempMaxC": 20.9,
+          "precipitationChance": 26
+        },
+        {
+          "date": "2026-12-24",
+          "tempMinC": 11.3,
+          "tempMaxC": 19.3,
+          "precipitationChance": 24
+        },
+        {
+          "date": "2026-12-25",
+          "tempMinC": 5.6,
+          "tempMaxC": 17.6,
+          "precipitationChance": 23
+        },
+        {
+          "date": "2026-12-26",
+          "tempMinC": 4.9,
+          "tempMaxC": 16.9,
+          "precipitationChance": 12
+        },
+        {
+          "date": "2026-12-27",
+          "tempMinC": 4.2,
+          "tempMaxC": 17.2,
+          "precipitationChance": 8
+        },
+        {
+          "date": "2026-12-28",
+          "tempMinC": 4.5,
+          "tempMaxC": 26.5,
+          "precipitationChance": 8
+        }
+      ]
+    },
+    "ES-andalusia": {
+      "locationName": "Andalusia",
+      "temperatureC": 15,
+      "humidity": 63,
+      "windKmh": 6,
+      "precipitationChance": 0,
+      "updatedAt": "2026-11-29T11:55:30.455Z",
+      "forecast30d": [
+        {
+          "date": "2026-11-29",
+          "tempMinC": 9,
+          "tempMaxC": 18,
+          "precipitationChance": 0
+        },
+        {
+          "date": "2026-11-30",
+          "tempMinC": 7,
+          "tempMaxC": 18,
+          "precipitationChance": 0
+        },
+        {
+          "date": "2026-12-01",
+          "tempMinC": 6,
+          "tempMaxC": 18,
+          "precipitationChance": 0
+        },
+        {
+          "date": "2026-12-02",
+          "tempMinC": 8,
+          "tempMaxC": 19,
+          "precipitationChance": 0
+        },
+        {
+          "date": "2026-12-03",
+          "tempMinC": 9,
+          "tempMaxC": 20,
+          "precipitationChance": 0
+        },
+        {
+          "date": "2026-12-04",
+          "tempMinC": 9,
+          "tempMaxC": 19,
+          "precipitationChance": 0
+        },
+        {
+          "date": "2026-12-05",
+          "tempMinC": 10,
+          "tempMaxC": 21,
+          "precipitationChance": 0
+        },
+        {
+          "date": "2026-12-06",
+          "tempMinC": 10,
+          "tempMaxC": 17,
+          "precipitationChance": 6
+        },
+        {
+          "date": "2026-12-07",
+          "tempMinC": 7,
+          "tempMaxC": 16,
+          "precipitationChance": 4
+        },
+        {
+          "date": "2026-12-08",
+          "tempMinC": 6,
+          "tempMaxC": 16,
+          "precipitationChance": 11
+        },
+        {
+          "date": "2026-12-09",
+          "tempMinC": 11,
+          "tempMaxC": 18,
+          "precipitationChance": 14
+        },
+        {
+          "date": "2026-12-10",
+          "tempMinC": 9,
+          "tempMaxC": 16,
+          "precipitationChance": 12
+        },
+        {
           "date": "2026-12-11",
           "tempMinC": 5,
-          "tempMaxC": 16,
-          "precipitationChance": 10
+          "tempMaxC": 12,
+          "precipitationChance": 11
         },
         {
           "date": "2026-12-12",
-          "tempMinC": 5,
-          "tempMaxC": 15,
+          "tempMinC": 2,
+          "tempMaxC": 10,
           "precipitationChance": 8
         },
         {
           "date": "2026-12-13",
-          "tempMinC": 6,
-          "tempMaxC": 15,
-          "precipitationChance": 27
+          "tempMinC": 2,
+          "tempMaxC": 12,
+          "precipitationChance": 15
         },
         {
           "date": "2026-12-14",
-          "tempMinC": 9.2,
-          "tempMaxC": 18.2,
-          "precipitationChance": 8
+          "tempMinC": 8,
+          "tempMaxC": 13,
+          "precipitationChance": 19
         },
         {
           "date": "2026-12-15",
-          "tempMinC": 7.3,
-          "tempMaxC": 16.3,
-          "precipitationChance": 11
+          "tempMinC": 6.2,
+          "tempMaxC": 16.2,
+          "precipitationChance": 12
         },
         {
           "date": "2026-12-16",
-          "tempMinC": 3.6,
-          "tempMaxC": 14.6,
-          "precipitationChance": 11
+          "tempMinC": 11.3,
+          "tempMaxC": 18.3,
+          "precipitationChance": 15
         },
         {
           "date": "2026-12-17",
-          "tempMinC": 4.7,
-          "tempMaxC": 16.7,
-          "precipitationChance": 11
+          "tempMinC": 8.6,
+          "tempMaxC": 15.6,
+          "precipitationChance": 13
         },
         {
           "date": "2026-12-18",
-          "tempMinC": 4.9,
-          "tempMaxC": 15.9,
-          "precipitationChance": 11
+          "tempMinC": 4.7,
+          "tempMaxC": 11.7,
+          "precipitationChance": 12
         },
         {
           "date": "2026-12-19",
-          "tempMinC": 5,
-          "tempMaxC": 15,
+          "tempMinC": 1.9,
+          "tempMaxC": 9.9,
           "precipitationChance": 9
         },
         {
           "date": "2026-12-20",
-          "tempMinC": 6.2,
-          "tempMaxC": 15.2,
-          "precipitationChance": 28
+          "tempMinC": 2,
+          "tempMaxC": 12,
+          "precipitationChance": 16
         },
         {
           "date": "2026-12-21",
-          "tempMinC": 9.5,
-          "tempMaxC": 18.5,
-          "precipitationChance": 9
+          "tempMinC": 8.2,
+          "tempMaxC": 13.2,
+          "precipitationChance": 20
         },
         {
           "date": "2026-12-22",
-          "tempMinC": 6.9,
-          "tempMaxC": 15.9,
-          "precipitationChance": 12
+          "tempMinC": 6.5,
+          "tempMaxC": 16.5,
+          "precipitationChance": 13
         },
         {
           "date": "2026-12-23",
-          "tempMinC": 3.3,
-          "tempMaxC": 14.3,
-          "precipitationChance": 12
+          "tempMinC": 10.9,
+          "tempMaxC": 17.9,
+          "precipitationChance": 16
         },
         {
           "date": "2026-12-24",
-          "tempMinC": 4.6,
-          "tempMaxC": 16.6,
-          "precipitationChance": 12
+          "tempMinC": 8.3,
+          "tempMaxC": 15.3,
+          "precipitationChance": 14
         },
         {
           "date": "2026-12-25",
-          "tempMinC": 4.9,
-          "tempMaxC": 15.9,
-          "precipitationChance": 12
+          "tempMinC": 4.6,
+          "tempMaxC": 11.5,
+          "precipitationChance": 13
         },
         {
           "date": "2026-12-26",
-          "tempMinC": 5.2,
-          "tempMaxC": 15.2,
+          "tempMinC": 1.9,
+          "tempMaxC": 9.9,
           "precipitationChance": 10
         },
         {
           "date": "2026-12-27",
-          "tempMinC": 6.5,
-          "tempMaxC": 15.5,
-          "precipitationChance": 29
+          "tempMinC": 2.2,
+          "tempMaxC": 12.2,
+          "precipitationChance": 17
+        },
+        {
+          "date": "2026-12-28",
+          "tempMinC": 8.5,
+          "tempMaxC": 13.5,
+          "precipitationChance": 21
         }
       ]
     },
     "FR-occitanie": {
       "locationName": "Occitanie",
-      "temperatureC": 10,
-      "humidity": 44,
-      "windKmh": 13,
+      "temperatureC": 11,
+      "humidity": 64,
+      "windKmh": 5,
       "precipitationChance": 0,
-      "updatedAt": "2026-11-28T11:43:37.631Z",
+      "updatedAt": "2026-11-29T11:55:30.651Z",
       "forecast30d": [
-        {
-          "date": "2026-11-28",
-          "tempMinC": 2,
-          "tempMaxC": 11,
-          "precipitationChance": 0
-        },
         {
           "date": "2026-11-29",
           "tempMinC": 6,
           "tempMaxC": 12,
-          "precipitationChance": 13
+          "precipitationChance": 8
         },
         {
           "date": "2026-11-30",
-          "tempMinC": 5,
+          "tempMinC": 4,
           "tempMaxC": 14,
-          "precipitationChance": 3
+          "precipitationChance": 0
         },
         {
           "date": "2026-12-01",
@@ -1557,348 +1551,354 @@
         },
         {
           "date": "2026-12-02",
-          "tempMinC": 4,
-          "tempMaxC": 12,
-          "precipitationChance": 0
+          "tempMinC": 6,
+          "tempMaxC": 13,
+          "precipitationChance": 3
         },
         {
           "date": "2026-12-03",
-          "tempMinC": 5,
-          "tempMaxC": 13,
-          "precipitationChance": 3
+          "tempMinC": 6,
+          "tempMaxC": 11,
+          "precipitationChance": 7
         },
         {
           "date": "2026-12-04",
           "tempMinC": 3,
           "tempMaxC": 13,
-          "precipitationChance": 3
+          "precipitationChance": 8
         },
         {
           "date": "2026-12-05",
-          "tempMinC": 2,
-          "tempMaxC": 10,
+          "tempMinC": 1,
+          "tempMaxC": 13,
           "precipitationChance": 3
         },
         {
           "date": "2026-12-06",
-          "tempMinC": 1,
-          "tempMaxC": 10,
-          "precipitationChance": 4
+          "tempMinC": 3,
+          "tempMaxC": 12,
+          "precipitationChance": 8
         },
         {
           "date": "2026-12-07",
           "tempMinC": 1,
           "tempMaxC": 11,
-          "precipitationChance": 9
+          "precipitationChance": 5
         },
         {
           "date": "2026-12-08",
-          "tempMinC": 4,
-          "tempMaxC": 13,
-          "precipitationChance": 10
+          "tempMinC": 0,
+          "tempMaxC": 9,
+          "precipitationChance": 7
         },
         {
           "date": "2026-12-09",
-          "tempMinC": 8,
-          "tempMaxC": 11,
-          "precipitationChance": 10
+          "tempMinC": -1,
+          "tempMaxC": 8,
+          "precipitationChance": 8
         },
         {
           "date": "2026-12-10",
-          "tempMinC": 2,
-          "tempMaxC": 10,
-          "precipitationChance": 14
+          "tempMinC": 0,
+          "tempMaxC": 7,
+          "precipitationChance": 8
         },
         {
           "date": "2026-12-11",
-          "tempMinC": -2,
-          "tempMaxC": 7,
-          "precipitationChance": 12
+          "tempMinC": 2,
+          "tempMaxC": 6,
+          "precipitationChance": 10
         },
         {
           "date": "2026-12-12",
-          "tempMinC": -1,
-          "tempMaxC": 7,
+          "tempMinC": 0,
+          "tempMaxC": 5,
           "precipitationChance": 12
         },
         {
           "date": "2026-12-13",
-          "tempMinC": 3,
-          "tempMaxC": 7,
-          "precipitationChance": 0
+          "tempMinC": 0,
+          "tempMaxC": 9,
+          "precipitationChance": 17
         },
         {
           "date": "2026-12-14",
-          "tempMinC": 1.2,
-          "tempMaxC": 11.2,
-          "precipitationChance": 10
+          "tempMinC": 4,
+          "tempMaxC": 8,
+          "precipitationChance": 0
         },
         {
           "date": "2026-12-15",
-          "tempMinC": 4.3,
-          "tempMaxC": 13.3,
-          "precipitationChance": 11
+          "tempMinC": 0.2,
+          "tempMaxC": 9.2,
+          "precipitationChance": 8
         },
         {
           "date": "2026-12-16",
-          "tempMinC": 7.6,
-          "tempMaxC": 10.6,
-          "precipitationChance": 11
+          "tempMinC": -0.7,
+          "tempMaxC": 8.3,
+          "precipitationChance": 9
         },
         {
           "date": "2026-12-17",
-          "tempMinC": 1.7,
-          "tempMaxC": 9.7,
-          "precipitationChance": 15
+          "tempMinC": -0.4,
+          "tempMaxC": 6.6,
+          "precipitationChance": 9
         },
         {
           "date": "2026-12-18",
-          "tempMinC": -2.1,
-          "tempMaxC": 6.9,
-          "precipitationChance": 13
+          "tempMinC": 1.7,
+          "tempMaxC": 5.7,
+          "precipitationChance": 11
         },
         {
           "date": "2026-12-19",
-          "tempMinC": -1,
-          "tempMaxC": 7,
+          "tempMinC": -0.1,
+          "tempMaxC": 4.9,
           "precipitationChance": 13
         },
         {
           "date": "2026-12-20",
-          "tempMinC": 3.2,
-          "tempMaxC": 7.2,
-          "precipitationChance": 1
+          "tempMinC": 0,
+          "tempMaxC": 9,
+          "precipitationChance": 18
         },
         {
           "date": "2026-12-21",
-          "tempMinC": 1.5,
-          "tempMaxC": 11.5,
-          "precipitationChance": 11
+          "tempMinC": 4.2,
+          "tempMaxC": 8.2,
+          "precipitationChance": 1
         },
         {
           "date": "2026-12-22",
-          "tempMinC": 3.9,
-          "tempMaxC": 12.9,
-          "precipitationChance": 12
+          "tempMinC": 0.5,
+          "tempMaxC": 9.5,
+          "precipitationChance": 9
         },
         {
           "date": "2026-12-23",
-          "tempMinC": 7.3,
-          "tempMaxC": 10.3,
-          "precipitationChance": 12
+          "tempMinC": -1.1,
+          "tempMaxC": 7.9,
+          "precipitationChance": 10
         },
         {
           "date": "2026-12-24",
-          "tempMinC": 1.6,
-          "tempMaxC": 9.5,
-          "precipitationChance": 16
+          "tempMinC": -0.7,
+          "tempMaxC": 6.3,
+          "precipitationChance": 10
         },
         {
           "date": "2026-12-25",
-          "tempMinC": -2.1,
-          "tempMaxC": 6.9,
-          "precipitationChance": 14
+          "tempMinC": 1.6,
+          "tempMaxC": 5.6,
+          "precipitationChance": 12
         },
         {
           "date": "2026-12-26",
-          "tempMinC": -0.8,
-          "tempMaxC": 7.2,
+          "tempMinC": -0.1,
+          "tempMaxC": 4.9,
           "precipitationChance": 14
         },
         {
           "date": "2026-12-27",
-          "tempMinC": 3.5,
-          "tempMaxC": 7.5,
+          "tempMinC": 0.2,
+          "tempMaxC": 9.2,
+          "precipitationChance": 19
+        },
+        {
+          "date": "2026-12-28",
+          "tempMinC": 4.5,
+          "tempMaxC": 8.5,
           "precipitationChance": 2
         }
       ]
     },
     "DE-bavaria": {
       "locationName": "Bavaria",
-      "temperatureC": 1,
-      "humidity": 78,
-      "windKmh": 17,
+      "temperatureC": -1,
+      "humidity": 84,
+      "windKmh": 14,
       "precipitationChance": 0,
-      "updatedAt": "2026-11-28T11:43:37.837Z",
+      "updatedAt": "2026-11-29T11:55:30.847Z",
       "forecast30d": [
-        {
-          "date": "2026-11-28",
-          "tempMinC": -1,
-          "tempMaxC": 1,
-          "precipitationChance": 0
-        },
         {
           "date": "2026-11-29",
           "tempMinC": -2,
-          "tempMaxC": 2,
-          "precipitationChance": 8
+          "tempMaxC": 0,
+          "precipitationChance": 0
         },
         {
           "date": "2026-11-30",
           "tempMinC": -1,
           "tempMaxC": 1,
-          "precipitationChance": 45
+          "precipitationChance": 33
         },
         {
           "date": "2026-12-01",
-          "tempMinC": -1,
+          "tempMinC": -2,
           "tempMaxC": 2,
           "precipitationChance": 0
         },
         {
           "date": "2026-12-02",
-          "tempMinC": -2,
-          "tempMaxC": 1,
-          "precipitationChance": 41
+          "tempMinC": -3,
+          "tempMaxC": -1,
+          "precipitationChance": 39
         },
         {
           "date": "2026-12-03",
-          "tempMinC": -2,
-          "tempMaxC": 4,
-          "precipitationChance": 55
+          "tempMinC": -1,
+          "tempMaxC": 3,
+          "precipitationChance": 68
         },
         {
           "date": "2026-12-04",
           "tempMinC": -1,
-          "tempMaxC": 1,
-          "precipitationChance": 10
+          "tempMaxC": 4,
+          "precipitationChance": 7
         },
         {
           "date": "2026-12-05",
           "tempMinC": -2,
-          "tempMaxC": 2,
-          "precipitationChance": 6
-        },
-        {
-          "date": "2026-12-06",
-          "tempMinC": -3,
-          "tempMaxC": 0,
+          "tempMaxC": 1,
           "precipitationChance": 4
         },
         {
+          "date": "2026-12-06",
+          "tempMinC": -5,
+          "tempMaxC": 0,
+          "precipitationChance": 17
+        },
+        {
           "date": "2026-12-07",
-          "tempMinC": -4,
-          "tempMaxC": 2,
-          "precipitationChance": 16
+          "tempMinC": -6,
+          "tempMaxC": 0,
+          "precipitationChance": 6
         },
         {
           "date": "2026-12-08",
-          "tempMinC": -1,
+          "tempMinC": -5,
           "tempMaxC": 2,
           "precipitationChance": 21
         },
         {
           "date": "2026-12-09",
-          "tempMinC": -2,
-          "tempMaxC": 2,
-          "precipitationChance": 31
+          "tempMinC": -3,
+          "tempMaxC": 1,
+          "precipitationChance": 30
         },
         {
           "date": "2026-12-10",
-          "tempMinC": -2,
+          "tempMinC": -3,
+          "tempMaxC": 0,
+          "precipitationChance": 31
+        },
+        {
+          "date": "2026-12-11",
+          "tempMinC": -4,
+          "tempMaxC": -1,
+          "precipitationChance": 27
+        },
+        {
+          "date": "2026-12-12",
+          "tempMinC": -8,
+          "tempMaxC": -3,
+          "precipitationChance": 33
+        },
+        {
+          "date": "2026-12-13",
+          "tempMinC": -8,
           "tempMaxC": 0,
           "precipitationChance": 25
         },
         {
-          "date": "2026-12-11",
-          "tempMinC": -5,
-          "tempMaxC": -1,
-          "precipitationChance": 29
-        },
-        {
-          "date": "2026-12-12",
-          "tempMinC": -9,
-          "tempMaxC": -2,
-          "precipitationChance": 31
-        },
-        {
-          "date": "2026-12-13",
-          "tempMinC": -3,
-          "tempMaxC": 0,
+          "date": "2026-12-14",
+          "tempMinC": -4,
+          "tempMaxC": 1,
           "precipitationChance": 0
         },
         {
-          "date": "2026-12-14",
-          "tempMinC": -3.8,
-          "tempMaxC": 2.2,
-          "precipitationChance": 17
-        },
-        {
           "date": "2026-12-15",
-          "tempMinC": -0.7,
-          "tempMaxC": 2.3,
+          "tempMinC": -4.8,
+          "tempMaxC": 2.2,
           "precipitationChance": 22
         },
         {
           "date": "2026-12-16",
-          "tempMinC": -2.4,
-          "tempMaxC": 1.6,
-          "precipitationChance": 32
+          "tempMinC": -2.7,
+          "tempMaxC": 1.3,
+          "precipitationChance": 31
         },
         {
           "date": "2026-12-17",
-          "tempMinC": -2.3,
-          "tempMaxC": -0.3,
-          "precipitationChance": 26
-        },
-        {
-          "date": "2026-12-18",
-          "tempMinC": -5.1,
-          "tempMaxC": -1.1,
-          "precipitationChance": 30
-        },
-        {
-          "date": "2026-12-19",
-          "tempMinC": -9,
-          "tempMaxC": -2,
+          "tempMinC": -3.4,
+          "tempMaxC": -0.4,
           "precipitationChance": 32
         },
         {
+          "date": "2026-12-18",
+          "tempMinC": -4.3,
+          "tempMaxC": -1.3,
+          "precipitationChance": 28
+        },
+        {
+          "date": "2026-12-19",
+          "tempMinC": -8.1,
+          "tempMaxC": -3.1,
+          "precipitationChance": 34
+        },
+        {
           "date": "2026-12-20",
-          "tempMinC": -2.8,
-          "tempMaxC": 0.2,
-          "precipitationChance": 1
+          "tempMinC": -8,
+          "tempMaxC": 0,
+          "precipitationChance": 26
         },
         {
           "date": "2026-12-21",
-          "tempMinC": -3.5,
-          "tempMaxC": 2.5,
-          "precipitationChance": 18
+          "tempMinC": -3.8,
+          "tempMaxC": 1.2,
+          "precipitationChance": 1
         },
         {
           "date": "2026-12-22",
-          "tempMinC": -1.1,
-          "tempMaxC": 1.9,
+          "tempMinC": -4.5,
+          "tempMaxC": 2.5,
           "precipitationChance": 23
         },
         {
           "date": "2026-12-23",
-          "tempMinC": -2.7,
-          "tempMaxC": 1.3,
-          "precipitationChance": 33
+          "tempMinC": -3.2,
+          "tempMaxC": 0.9,
+          "precipitationChance": 32
         },
         {
           "date": "2026-12-24",
-          "tempMinC": -2.4,
-          "tempMaxC": -0.4,
-          "precipitationChance": 27
-        },
-        {
-          "date": "2026-12-25",
-          "tempMinC": -5.1,
-          "tempMaxC": -1.1,
-          "precipitationChance": 31
-        },
-        {
-          "date": "2026-12-26",
-          "tempMinC": -8.8,
-          "tempMaxC": -1.8,
+          "tempMinC": -3.7,
+          "tempMaxC": -0.7,
           "precipitationChance": 33
         },
         {
+          "date": "2026-12-25",
+          "tempMinC": -4.4,
+          "tempMaxC": -1.4,
+          "precipitationChance": 29
+        },
+        {
+          "date": "2026-12-26",
+          "tempMinC": -8.1,
+          "tempMaxC": -3.1,
+          "precipitationChance": 35
+        },
+        {
           "date": "2026-12-27",
-          "tempMinC": -2.5,
-          "tempMaxC": 0.5,
+          "tempMinC": -7.8,
+          "tempMaxC": 0.2,
+          "precipitationChance": 27
+        },
+        {
+          "date": "2026-12-28",
+          "tempMinC": -3.5,
+          "tempMaxC": 1.5,
           "precipitationChance": 2
         }
       ]
